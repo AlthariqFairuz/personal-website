@@ -92,10 +92,9 @@ export const experiences: Experience[] = [
     summary:
       "Deployed as part of a 3-person engineering team to optimize Bank Mega's telemarketing QC platform, building an automated system to assess and score sales agents' performance.",
     highlights: [
-      "Cut QA review time from the full length of a ticket's recordings (30 minutes on average, up to 60) to about 5 minutes per ticket across 12 campaigns.",
-      'Reduced the time spent checking call audio by up to 98% by grading recordings automatically instead of listening to them one by one.',
+      "Cut QA review time per ticket by roughly 83–92%, from the full length of its recordings (30 minutes on average, up to 60) to about 5 minutes across 12 campaigns, by grading recordings automatically instead of having reviewers listen to them one by one.",
       "Automated the setup of each campaign's grading rules and LLM prompts in line with the bank's SOPs.",
-      'Streamlined the QA workflow to handle high daily volumes of sales calls with near-zero manual intervention.',
+      'Streamlined the QA workflow to handle 1,000–2,000 call recordings per day with near-zero manual intervention.',
     ],
     tech: ['Python', 'OpenAI', 'PostgreSQL', 'Redis', 'MinIO', 'RAG', 'LLM'],
   },
@@ -104,11 +103,11 @@ export const experiences: Experience[] = [
     role: 'Research Assistant',
     period: 'Apr 2026 — Present',
     summary:
-      'Built the detection method and its evaluation for a project that finds blocked roads after disasters from before/after satellite images, supporting road network restoration planning with civil engineering researchers at ITB and ITERA. The method reuses a frozen vision foundation model (DINOv3) and trains only a small classifier, so it works with scarce disaster labels.',
+      'Built the detection method and evaluation for a project that finds blocked roads after disasters from before/after satellite images, supporting road restoration planning with civil engineering researchers at ITB and ITERA. The detector pairs a frozen DINOv3 ViT-L with an 83k-parameter classifier, so it works with scarce disaster labels.',
     highlights: [
-      'Built a blocked-road detector from a frozen DINOv3 ViT-L and an 83k-parameter classifier, reaching F1 0.902 (95% CI 0.879–0.920) on held-out areas of the 2018 Palu earthquake and beating 8 baselines in all 5 test areas, including a published change detector (BIT, +0.20) and road extraction (D-LinkNet, +0.41).',
-      'Showed that pretraining matters more than architecture: DINOv3 using only the after image (F1 0.849) beat a ResNet-50 that sees both images (0.715). About 20 further model changes, including fine-tuning, gave no gain; the remaining errors cluster in segments with conflicting labels (56%).',
-      'Showed transfer to floods (SpaceNet 8, F1 0.882 after retraining) and linked detection to repair-crew scheduling: in simulation, crews restored access to 93.9% of housing, vs 49.4% without detection.',
+      'Reached F1 0.902 (95% CI 0.879–0.920) on held-out areas of the 2018 Palu earthquake, beating 8 baselines in all 5 test areas, including BIT (+0.20) and D-LinkNet (+0.41).',
+      'Showed that pretraining mattered more than architecture: DINOv3 using only the after image (F1 0.849) outperformed a ResNet-50 that sees both images (0.715), and about 20 further changes, including fine-tuning, gave no gain.',
+      'Transferred the method to floods (SpaceNet 8, F1 0.882 after retraining); in a crew-scheduling simulation, detection raised restored housing access from 49.4% to 93.9%.',
     ],
     tech: ['PyTorch', 'DINOv3', 'Hugging Face', 'Python', 'QGIS', 'Computer Vision'],
   },
@@ -143,7 +142,7 @@ export const experiences: Experience[] = [
     summary:
       'Course assistant for IF2121 Computational Logic, IF3170 Artificial Intelligence, and IF3270 Machine Learning, supporting 194 students over the semester across three concurrent classes.',
     highlights: [
-      'Designed and wrote specifications for more than four hands-on ML labs and five major course projects, turning course objectives into practical, gradeable assignments.',
+      'Designed and wrote specifications for more than four hands-on ML labs and five major course projects, turning course objectives into practical, gradable assignments.',
       'Coordinated with lecturers and fellow assistants throughout the course to align lab content, grading standards, and project expectations.',
     ],
     tech: ['Python', 'PyTorch', 'TensorFlow', 'Scikit-learn', 'Jupyter'],
