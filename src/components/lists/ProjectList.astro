@@ -1,0 +1,52 @@
+---
+import TimelineCard from '../TimelineCard.astro';
+import Icon from '../Icon.astro';
+import { projects } from '../../data/cv';
+import { stagger } from '../../lib/stagger';
+
+interface Props {
+  /** Short version for the home page: description only, no bullets */
+  compact?: boolean;
+  limit?: number;
+}
+
+const { compact = false, limit } = Astro.props;
+const items = projects.slice(0, limit);
+---
+
+<ol class="timeline">
+  {
+    items.map((p, i) => (
+      <TimelineCard eyebrow={p.kind} title={p.title} date={p.date} delay={stagger(i)}>
+        <p>{p.description}</p>
+        {!compact && (
+          <ul class="bullets">
+            {p.points.map((pt) => (
+              <li>{pt}</li>
+            ))}
+          </ul>
+        )}
+        <a class="project-link" href={p.link.href} target="_blank" rel="noopener noreferrer">
+          <Icon name="github" />
+          <span>{p.link.label}</span>
+          <Icon name="arrow" size={14} />
+        </a>
+      </TimelineCard>
+    ))
+  }
+</ol>
+
+<style>
+  .project-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    justify-self: start;
+    font-weight: 600;
+    color: var(--primary);
+    transition: opacity 0.2s ease;
+  }
+  .project-link:hover {
+    opacity: 0.8;
+  }
+</style>

@@ -4,6 +4,7 @@ import Hero from '../components/Hero.astro';
 import Section from '../components/Section.astro';
 import ContactSection from '../components/ContactSection.astro';
 import PublicationList from '../components/lists/PublicationList.astro';
+import ProjectList from '../components/lists/ProjectList.astro';
 import ExperienceList from '../components/lists/ExperienceList.astro';
 import AwardList from '../components/lists/AwardList.astro';
 ---
@@ -18,6 +19,15 @@ import AwardList from '../components/lists/AwardList.astro';
     more={{ href: '/publications', label: 'View full details' }}
   >
     <PublicationList compact />
+  </Section>
+
+  <Section
+    eyebrow="Projects"
+    title="Selected Projects"
+    subtitle="Independent research and engineering work"
+    more={{ href: '/projects', label: 'View full details' }}
+  >
+    <ProjectList compact limit={2} />
   </Section>
 
   <Section
