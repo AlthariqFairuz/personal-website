@@ -60,15 +60,15 @@ export const profile = {
   email: 'althariqfairuz273@gmail.com',
   phone: '+62 813 7488 4029',
   tagline:
-    'I research and build machine learning systems, from reinforcement learning for markets and robots to computer vision for disaster response.',
+    'I research and build machine learning systems: reinforcement learning for markets and robots, and computer vision for disaster response.',
   // Hero intro. Text in [brackets] is highlighted in the accent color.
   intro:
-    "I'm an [Informatics Engineering] graduate (cum laude) from [Institut Teknologi Bandung], working as an [AI Engineer] at [Juxtalabs] and a [Research Assistant] at ITB. I build machine learning systems across the full lifecycle, from [reinforcement learning] research presented at [IEEE ICAICTA 2026] and [foundation models] for disaster imagery to [LLM] products shipped in production.",
+    "I'm an [Informatics Engineering] graduate (cum laude) from [Institut Teknologi Bandung], working as an [AI Engineer] at [Juxtalabs] and a [Research Assistant] at ITB. My work ranges from [reinforcement learning] research presented at [IEEE ICAICTA 2026] and [foundation models] for disaster imagery to [LLM] products running in production.",
   summary: [
-    'Informatics Engineering graduate (cum laude, GPA 3.6/4.0) from Institut Teknologi Bandung with hands-on experience in machine learning research and in deploying AI systems in practice.',
+    'Informatics Engineering graduate (cum laude, GPA 3.6/4.0) from Institut Teknologi Bandung. I do machine learning research and ship AI systems to production.',
     'I presented research at IEEE ICAICTA 2026, detect blocked roads after disasters from satellite imagery with a frozen vision foundation model in a cross-disciplinary team, and study camera-based robot learning in simulation. In industry, I build and benchmark LLM systems, from automated call grading to RAG chatbots.',
     'Across this work, my recurring question is how to make knowledge from large models or privileged experts work under limited data and distribution shift. I care about careful evaluation: held-out test sets, multiple seeds, and reporting negative results.',
-    'I am looking to contribute to research or industry teams where machine learning is used to solve meaningful, data-driven problems.',
+    'I am looking for research or industry roles in machine learning, especially work on learning from limited data and under distribution shift.',
   ],
   cv: '/cv-muhammad-al-thariq-fairuz.pdf',
   // First role (AI Lab Assistant, ITB). Used to compute years of experience.
@@ -90,11 +90,11 @@ export const experiences: Experience[] = [
     role: 'AI Engineer',
     period: 'Apr 2026 — Present',
     summary:
-      "Deployed as part of a 3-person engineering team to optimize Bank Mega's telemarketing QC platform, building an automated system to assess and score sales agents' performance.",
+      "Built, with a 3-person engineering team, the automated system that assesses and scores sales agents' calls on Bank Mega's telemarketing QC platform.",
     highlights: [
-      "Cut QA review time per ticket by roughly 83–92%, from the full length of its recordings (30 minutes on average, up to 60) to about 5 minutes across 12 campaigns, by grading recordings automatically instead of having reviewers listen to them one by one.",
+      "Cut QA review time per ticket by 83–92%, from the full length of its recordings (30 minutes on average, up to 60) to about 5 minutes across 12 campaigns, by having an LLM grade the recordings instead of reviewers listening to each one.",
       "Automated the setup of each campaign's grading rules and LLM prompts in line with the bank's SOPs.",
-      'Streamlined the QA workflow to handle 1,000–2,000 call recordings per day with near-zero manual intervention.',
+      'Scaled the QA workflow to 1,000–2,000 call recordings per day with almost no manual work.',
     ],
     tech: ['Python', 'OpenAI', 'PostgreSQL', 'Redis', 'MinIO', 'RAG', 'LLM'],
   },
@@ -116,7 +116,7 @@ export const experiences: Experience[] = [
     role: 'AI Software Engineer',
     period: 'Oct 2025 — Jan 2026',
     summary:
-      'Collaborated with the engineering team to develop and maintain scalable software solutions with high code quality and performance. Architected and developed a RAG chatbot to enhance data retrieval capabilities.',
+      "Designed and built a RAG chatbot that answers questions about the company's products, and maintained backend services with the engineering team.",
     highlights: [
       'Benchmarked FAISS against the existing Qdrant vector search; FAISS was only 1–2% faster on query latency, not enough to justify switching.',
       "Benchmarked Qwen 12B and GPT-OSS 120B on latency and cost as the LLM behind the chatbot's product-information retrieval.",
@@ -142,7 +142,7 @@ export const experiences: Experience[] = [
     summary:
       'Course assistant for IF2121 Computational Logic, IF3170 Artificial Intelligence, and IF3270 Machine Learning, supporting 194 students over the semester across three concurrent classes.',
     highlights: [
-      'Designed and wrote specifications for more than four hands-on ML labs and five major course projects, turning course objectives into practical, gradable assignments.',
+      'Designed and wrote specifications for more than four hands-on ML labs and five major course projects, each tied to the course objectives and graded against a clear rubric.',
       'Coordinated with lecturers and fellow assistants throughout the course to align lab content, grading standards, and project expectations.',
     ],
     tech: ['Python', 'PyTorch', 'TensorFlow', 'Scikit-learn', 'Jupyter'],
@@ -226,7 +226,7 @@ export const achievements: Achievement[] = [
     event: 'BRICS Industrial Innovation Contest 2026',
     date: 'May 2026',
     description:
-      'Received the Innovation Award for developing SEAGuard, an AI-driven platform that protects communities from natural disasters such as floods and hurricanes by predicting where they will strike, sending early warnings, and guiding people on how and where to evacuate.',
+      'Received the Innovation Award for SEAGuard, an AI platform that predicts natural disasters such as floods and hurricanes, sends early warnings, and tells people how and where to evacuate.',
   },
   {
     title: '1st Honorable Mention',
